@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "name": "ali alizade",
+        "age": 25,
+        "grades": [
+            18,
+            19.5,
+            20
+        ]
+    },
+    {
+        "id": 2,
+        "name": "morad javadi",
+        "age": 23,
+        "grades": [
+            17,
+            18.5,
+            19
+        ]
+    }
+]
